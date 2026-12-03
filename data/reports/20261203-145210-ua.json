@@ -1,0 +1,3531 @@
+{
+ "seed": "склопакет",
+ "region": "ua",
+ "region_name": "Україна (укр)",
+ "created": "2026-12-03T14:52:10Z",
+ "count": 250,
+ "intents": {
+  "mixed": 109,
+  "transactional": 87,
+  "informational": 48,
+  "commercial": 4,
+  "navigational": 2
+ },
+ "keywords": [
+  {
+   "keyword": "склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "",
+   "words": 1,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакети",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "",
+   "words": 1,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити",
+   "words": 2,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити",
+   "words": 2,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна",
+   "words": 2,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакети київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "київ",
+   "words": 2,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет код дк",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "код дк",
+   "words": 3,
+   "sources": [
+    "bing",
+    "duckduckgo",
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакети",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити",
+   "words": 2,
+   "sources": [
+    "bing",
+    "duckduckgo"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "акустичний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "акустичний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "алюмінієвий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "алюмінієвий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "армований склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "армований",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "балконний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "балконний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "броньований склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "броньований",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "гартований склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "гартований",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "герметизація склопакета",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "герметизація",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "гнутий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "гнутий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "двойний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двойний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "дерев'яний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "дерев'яний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "енергоефективний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "енергоефективний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "лопнув склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "лопнув",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "металопластиковий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "металопластиковий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "мультифункціональний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "мультифункціональний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "потрійний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "потрійний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "розбитий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "розбитий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "розсувний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "розсувний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "розібрати склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "розібрати",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "рідкий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "рідкий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет англійською",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "англійською",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет балкон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "балкон",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет бровари",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бровари",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет бронза",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "бронза",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет бу",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "бу",
+   "local": false,
+   "modifier": "бу",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вага",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "вага",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вартість",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "вартіст",
+   "local": false,
+   "modifier": "вартість",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет великий",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "великий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет виготовлення",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "виготовлення",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вишневе",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "вишневе",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вікна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "вікна",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вікно",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "вікно",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет вінниця",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "вінниця",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет глухий",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "глухий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет графіт",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "графіт",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двері",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет двокамерний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двокамерний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет дзеркальний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "дзеркальний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет енергозберігаючий",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "енергозберігаючий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет епіцентр",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "епіцентр",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет житомир",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "житомир",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет замовити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "замовити",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет заміна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "заміна",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет калькулятор",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "калькулятор",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "київ",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет кременчук",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "кременчук",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет кризет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кризет",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет луцьк",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "луцьк",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "львів",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет матовий",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "матовий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет миколаїв",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "миколаїв",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет одеса",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "одеса",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет одинарний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "одинарний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет однокамерний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "однокамерний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет олх",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "олх",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет панорамний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "панорамний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет пластиковий",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "пластиковий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет подвійний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "подвійний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет полтава",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "полтава",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет правопис",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "правопис",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет піскоструй",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "піскоструй",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет рехау",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "рехау",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет розміри",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "розмір",
+   "local": false,
+   "modifier": "розміри",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет розрахунок",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "розрахунок",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет рівне",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "рівне",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет сатин",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сатин",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет сендвіч",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сендвіч",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет солар",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "солар",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет сонцезахисний",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сонцезахисний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет стеко",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "стеко",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет стопсол",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "стопсол",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет тернопіль",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "тернопіль",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет товщина",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "товщина",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет тонований",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тонований",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет триплекс",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "триплекс",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ужгород",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "ужгород",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет фото",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "фото",
+   "local": false,
+   "modifier": "фото",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет харків",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "харків",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет це",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "це",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "ціни",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет черкаси",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "черкаси",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет чернівці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "чернівці",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ірпінь",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "ірпінь",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакети купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "структурний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "структурний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "теплий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "теплий",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "тріснув склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тріснув",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чорний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чорний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чотирикамерний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чотирикамерний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "шестикамерний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шестикамерний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "шумоізоляційний склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шумоізоляційний",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "двокамерний енергозберігаючий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двокамерний енергозберігаючий",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "двокамерний склопакет фото",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "фото",
+   "local": false,
+   "modifier": "двокамерний фото",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "двокамерний склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "двокамерний ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "де замовити склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "де замовити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "енергозберігаючий склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "енергозберігаючий ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет бровари",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити бровари",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет дніпро",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити дніпро",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет запоріжжя",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити запоріжжя",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити київ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити львів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет рівне",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити рівне",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замінити склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "замінити ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет бу",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити бу",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет двокамерний",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити двокамерний",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити львів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет однокамерний",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити однокамерний",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет рівне",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити рівне",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакети київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити київ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакети олх",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити олх",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "однокамерний енергозберігаючий склопакет",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "однокамерний енергозберігаючий",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "однокамерний склопакет товщина",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "однокамерний товщина",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "однокамерний склопакет це",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "однокамерний це",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "подвійний склопакет авто",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "подвійний авто",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет 24 мм",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "24 мм",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет 32 мм",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "32 мм",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет 40 мм",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "40 мм",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет 44 мм",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "44 мм",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет 48 мм",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "48 мм",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет балкон ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "балкон ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет бу олх",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "бу",
+   "local": false,
+   "modifier": "бу олх",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет біла церква",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "біла церква",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет в двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в двері",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет в сауну",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в сауну",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет двокамерний купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "двокамерний купити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет двокамерний ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "двокамерний ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для вікна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для вікна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для дверей",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для дверей",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для сауни",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для сауни",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для тераси",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для тераси",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з аргоном",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з аргоном",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з вентиляцією",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з вентиляцією",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з газом",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з газом",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з жалюзями",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з жалюзями",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з напиленням",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з напиленням",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з отвором",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з отвором",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з підігрівом",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з підігрівом",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з форточкою",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з форточкою",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет зі шпросами",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "зі шпросами",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет купити київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити київ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет купити львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити львів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет львів купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "львів купити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на балкон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на балкон",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на вікно",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на вікно",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на двері",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на замовлення",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "на замовлення",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на лоджію",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на лоджію",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет однокамерний купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "однокамерний купити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет однокамерний ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "однокамерний ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет подвійний ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "подвійний ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет під замовлення",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "під замовлення",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет сатин бронза",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сатин бронза",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет своїми руками",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "своїми руками",
+   "local": false,
+   "modifier": "своїми руками",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет сонячна панель",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сонячна панель",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет у ванну",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "у ванну",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет у вікно",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "у вікно",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна київ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна львів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна тернопіль",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна тернопіль",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна чернівці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна чернівці",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет що це",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що це",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет івано франківськ",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "івано франківськ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет із жалюзями",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "із жалюзями",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки важить склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "скільки",
+   "local": false,
+   "modifier": "скільки важить",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "трикамерний склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "трикамерний ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому запотіває склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому запотіває",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому лопають склопакети",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому лопають",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому лопнув склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому лопнув",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому потіють склопакети",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіють",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому потіє склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіє",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому тріскає склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому тріскає",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому тріснув склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому тріснув",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як виміряти склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як виміряти",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як замінити склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як замінити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як зняти склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як зняти",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як розібрати склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": true,
+   "modifier": "як розібрати",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка вага склопакета",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка вага",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка товщина склопакетів",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка товщина",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка ціна склопакета",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "який склопакет краще",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "який краще",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "який склопакет кращий",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "який кращий",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "які склопакети кращі",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "які кращі",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "двокамерний енергозберігаючий склопакет ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "двокамерний енергозберігаючий ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет без рами",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "замовити без рами",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет без рамы",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "замовити без рамы",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет у львові",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "замовити у львові",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити склопакет івано франківськ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "замовити івано франківськ",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замінити склопакет у вікні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "замінити у вікні",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "запотіває склопакет що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "запотіває що робити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет на вікно",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити на вікно",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет на двері",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити на двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет у львові",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити у львові",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити склопакет івано франківськ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити івано франківськ",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "лопнув склопакет що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "лопнув що робити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "розгерметизувався склопакет що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "розгерметизувався що робити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет без рами ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "без рами ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для вхідних дверей",
+   "intent": "navigational",
+   "intent_source": "rules",
+   "marker": "вхід",
+   "local": false,
+   "modifier": "для вхідних дверей",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет з сонячними панелями",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з сонячними панелями",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на балконні двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на балконні двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на вхідні двері",
+   "intent": "navigational",
+   "intent_source": "rules",
+   "marker": "вхід",
+   "local": false,
+   "modifier": "на вхідні двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на вікно ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "на вікно ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на двері ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "на двері ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на пластикові двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на пластикові двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет ціна за м2",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна за м2",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки камер в склопакеті",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "скільки",
+   "local": false,
+   "modifier": "скільки камер в",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує двокамерний склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує двокамерний",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує заміна склопакета",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує заміна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує однокамерний склопакет",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує однокамерний",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "тріснув склопакет що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "тріснув що робити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна замінити склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "чи можна замінити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна розібрати склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": true,
+   "modifier": "чи можна розібрати",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому потіють склопакети всередині",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіють всередині",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що таке двокамерний склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що таке двокамерний",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що таке енергозберігаючий склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що таке енергозберігаючий",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що таке однокамерний склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що таке однокамерний",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що таке подвійний склопакет",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що таке подвійний",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка гарантія на склопакети",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка гарантія на",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка товщина двокамерного склопакета",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка товщина двокамерного",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка товщина однокамерного склопакета",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка товщина однокамерного",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "який газ в склопакетах",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "який",
+   "local": false,
+   "modifier": "який газ в",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замінити склопакет у пластикових вікнах",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "замінити у пластикових вікнах",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет в дерев яну раму",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в дерев яну раму",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет для дерев яних вікон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для дерев яних вікон",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "склопакет на який рахунок віднести",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "який",
+   "local": false,
+   "modifier": "на який рахунок віднести",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує склопакет до вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує до вікна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує склопакет на балкон",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує на балкон",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує склопакет на двері",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує на двері",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому склопакети мають повітряні проміжки",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому мають повітряні проміжки",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що таке склопакети для вікон",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що таке для вікон",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як замінити склопакет у дверях",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як замінити у дверях",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як зняти склопакет з вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як зняти з вікна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як зняти склопакет з дверей",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як зняти з дверей",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як поміняти склопакет у вікні",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як поміняти у вікні",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замінити склопакет у пластикових вікнах ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "замінити у пластикових вікнах ціна",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує замінити склопакет в вікні",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує замінити в вікні",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що означає склопакет 4 16 4",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що означає 4 16 4",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як витягнути склопакет з металопластикового вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як витягнути з металопластикового вікна",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як замінити склопакет в пластиковому вікні",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як замінити в пластиковому вікні",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як зняти склопакет з пластикового вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як зняти з пластикового вікна",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна замінити склопакет в пластикових вікнах",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "чи можна замінити в пластикових вікнах",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому склопакети у вікнах сприяють кращій теплоізоляції",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "чому у вікнах сприяють кращій теплоізоляції",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому склопакети для вікон виготовляють так щоб між шибками були повітряні проміжки",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому для вікон виготовляють так щоб між шибками були повітряні проміжки",
+   "words": 12,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  }
+ ]
+}
