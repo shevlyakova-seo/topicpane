@@ -1,0 +1,4159 @@
+{
+ "seed": "пластикові вікна",
+ "region": "ua",
+ "region_name": "Україна (укр)",
+ "created": "2026-12-03T13:49:22Z",
+ "count": 296,
+ "intents": {
+  "mixed": 138,
+  "transactional": 114,
+  "informational": 41,
+  "commercial": 3
+ },
+ "keywords": [
+  {
+   "keyword": "пластикові вікна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "",
+   "words": 2,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "вікна пластикові енергозберігаючі",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "енергозберігаючі",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові арочні вікна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "арочні",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна англійською",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "англійською",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна антрацит",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "антрацит",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "бу",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна виноградів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "виноградів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна вишгород",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "вишгород",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна вінниця",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "вінниця",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна гадяч",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "гадяч",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна гайсин",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "гайсин",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна городок",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "городок",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна горіх",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "горіх",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна гостомель",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "гостомель",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна графіт",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "графіт",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двері",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна двокамерні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "двокамерні",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дніпро",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "дніпро",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дрогобич",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "дрогобич",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дубно",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "дубно",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна екіпаж",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "екіпаж",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна епсілон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "епсілон",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна епіцентр",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "епіцентр",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна жашків",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "жашків",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна житомир",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "житомир",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна жмеринка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "жмеринка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна жовква",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "жовква",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна запоріжжя",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "запоріжжя",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна золотоноша",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "золотоноша",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "київ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кольори",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кольори",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кременчук",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кременчук",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кропивницький",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кропивницький",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна купити",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна лохвиця",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "лохвиця",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна лубни",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "лубни",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна луцьк",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "луцьк",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "львів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна макарів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "макарів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна маленькі",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "маленькі",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна миколаїв",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "миколаїв",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна миргород",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "миргород",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна миронівка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "миронівка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна мокріють",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "мокріють",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна монтаж",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "монтаж",
+   "local": false,
+   "modifier": "монтаж",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна мукачево",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "мукачево",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ніжин",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "ніжин",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна обслуговування",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "обслуговування",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна обухів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "обухів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна овруч",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "овруч",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна одеса",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "одеса",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна олександрія",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "олександрія",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна олх",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "олх",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна охтирка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "охтирка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна павлоград",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "павлоград",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна переяслав",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "переяслав",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна погребище",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "погребище",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна полтава",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "полтава",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна потіють",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "потіють",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна прилуки",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "прилуки",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна регулювання",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "регулювання",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна режими",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "режими",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ремонт",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ремонт",
+   "local": false,
+   "modifier": "ремонт",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна рожище",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "рожище",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна розсувні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "розсувні",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ромни",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "ромни",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна рівне",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "рівне",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна самар",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "самар",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна сарни",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сарни",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна сквира",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сквира",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна славута",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "славута",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна сміла",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "сміла",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна старокостянтинів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "старокостянтинів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна суми",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "суми",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тараща",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тараща",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тернопіль",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "тернопіль",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тетіїв",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тетіїв",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна трикамерні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "трикамерні",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна троєщина",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "троєщина",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тульчин",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тульчин",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тячів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "тячів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ужгород",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "ужгород",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна україна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "україна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна умань",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "умань",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна установка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "установка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна фото",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "фото",
+   "local": false,
+   "modifier": "фото",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна фурнітура",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "фурнітура",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна фірма",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "фірма",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна фірми",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "фірми",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна харків",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "харків",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хмельницький",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "хмельницький",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хмільник",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "хмільник",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хуст",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "хуст",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "ціни",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна червоноград",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "червоноград",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна черкаси",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "черкаси",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чернівці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "чернівці",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чернігів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чернігів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чорні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чорні",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна шепетівка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шепетівка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна шептицький",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шептицький",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна шостка",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шостка",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна шпола",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шпола",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна шумоізоляція",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "шумоізоляція",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна южноукраїнськ",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "южноукраїнськ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна яворів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "яворів",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна яготин",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "яготин",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна івано-франківськ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "івано-франківськ",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна іллінці",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "іллінці",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ірпінь",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "ірпінь",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна іршава",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "іршава",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "євро пластикові вікна",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "євро",
+   "words": 3,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "алюмінієві чи пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "алюмінієві чи",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "вікна пластикові епіцентр львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "епіцентр львів",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "готові пластикові вікна епіцентр",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "готові епіцентр",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "де замовити пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": false,
+   "modifier": "де замовити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "замовити пластикові вікна житомир",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "замов",
+   "local": true,
+   "modifier": "замовити житомир",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "коли з'явилися пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "коли",
+   "local": false,
+   "modifier": "коли з'явилися",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити пластикові вікна епіцентр",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити епіцентр",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити пластикові вікна житомир",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": true,
+   "modifier": "купити житомир",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу житомир",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бу житомир",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу олх",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "бу олх",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу полтава",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бу полтава",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу чернівці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бу чернівці",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна біла церква",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "біла церква",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в епіцентрі",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в епіцентрі",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в кредит",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "кредит",
+   "local": false,
+   "modifier": "в кредит",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в україні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в україні",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в шепетівці",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в шепетівці",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна вінниця ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": true,
+   "modifier": "вінниця ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна глухі ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "глухі ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна горішні плавні",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "горішні плавні",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна двокамерні ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "двокамерні ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна для альтанки",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для альтанки",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна для тераси",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "для тераси",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дніпро ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "дніпро ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дрогобич ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "дрогобич ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна дубно ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "дубно ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна епіцентр вінниця",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "епіцентр вінниця",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна житомир ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "житомир ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна жовті води",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "жовті води",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна з вентиляцією",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з вентиляцією",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна з дверима",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з дверима",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна з жалюзями",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з жалюзями",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна з форточкою",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з форточкою",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна з шпросами",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "з шпросами",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна запоріжжя ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "запоріжжя ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна зима літо",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "зима літо",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна зимовий режим",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "зимовий режим",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна золотий дуб",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "золотий дуб",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна зі шпросами",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "зі шпросами",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кам янське",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кам янське",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна київ ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "київ ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна коломия ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "коломия ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна колір антрацит",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "колір антрацит",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна коричневі ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "коричневі ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна корсунь шевченківський",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "корсунь шевченківський",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кривий ріг",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "кривий ріг",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна луцьк ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "луцьк ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна львів ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "львів ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна літній режим",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "літній режим",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна літо зима",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "літо зима",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна могилів подільський",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "могилів подільський",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна мукачево ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "мукачево ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на балкон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на балкон",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на зиму",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на зиму",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на терасу",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на терасу",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна не закриваються",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "не закриваються",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ніжин ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ніжин ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна одеса ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "одеса ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна однокамерні ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "однокамерні ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна оплата частинами",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "оплата частинами",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна полтава ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "полтава ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна пропускають холод",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "пропускають холод",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна під дерево",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "під дерево",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна режим зима",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "режим зима",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна рівне епсілон",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "рівне епсілон",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна рівне фірми",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "рівне фірми",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна самбір ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "самбір ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна стандартні розміри",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "розмір",
+   "local": false,
+   "modifier": "стандартні розміри",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна стеко ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "стеко ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна та двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "та двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна темний дуб",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "темний дуб",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна тернопіль ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": true,
+   "modifier": "тернопіль ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна у вінниці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "у вінниці",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна у луцьку",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "у луцьку",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна у львові",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "у львові",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна україна ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "україна ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна умань ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "умань ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна харків ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "харків ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хмельницький ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "хмельницький ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хмельницький ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": true,
+   "modifier": "хмельницький ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хмільник ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "хмільник ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна хуст ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "хуст ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна київ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна київ",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна полтава",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна полтава",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна суми",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна суми",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна тернопіль",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна тернопіль",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна хмельницький",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна хмельницький",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна чернівці",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "ціна чернівці",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна шепетівка",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна шепетівка",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна червоноград ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": false,
+   "modifier": "червоноград ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна черкаси ціни",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": true,
+   "modifier": "черкаси ціни",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чернігів ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "чернігів ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чорні ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "чорні ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна чортків ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "чортків ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна як вибрати",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "як вибрати",
+   "local": false,
+   "modifier": "як вибрати",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна яка ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна які бувають",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "які",
+   "local": false,
+   "modifier": "які бувають",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна які кращі",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "які кращі",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна є відновлення",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "є відновлення",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна і двері",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "і двері",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна івано франківськ",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "івано франківськ",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна івано-франківськ ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "івано-франківськ ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна іршава ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "іршава ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "по чому пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "по чому",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштують пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштують",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки служать пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "скільки",
+   "local": false,
+   "modifier": "скільки служать",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому запотівають пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому запотівають",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому мокріють пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому мокріють",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому пластикові вікна потіють",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіють",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому плачуть пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому плачуть",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому течуть пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому течуть",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому цвітуть пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому цвітуть",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як відрегулювати пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як відрегулювати",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як регулювати пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як регулювати",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як утеплити пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як утеплити",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка ціна пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка ціна",
+   "words": 4,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "вікна пластикові бу івано франківськ",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "бу івано франківськ",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "запотівають пластикові вікна що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "запотівають що робити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "коли краще ставити пластикові вікна",
+   "intent": "commercial",
+   "intent_source": "rules",
+   "marker": "кращ",
+   "local": false,
+   "modifier": "коли краще ставити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "купити пластикові вікна івано франківськ",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "купи",
+   "local": false,
+   "modifier": "купити івано франківськ",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна 3 камерні ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "3 камерні ціна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна б у львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "б у львів",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна б/у луцьк",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "б у луцьк",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна б/у рівне",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "б у рівне",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу київська область",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бу київська область",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна бу львівська область",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "бу львівська область",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в зимовий режим",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в зимовий режим",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна в під їзд",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "в під їзд",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна городище черкаська область",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "городище черкаська область",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна городок хмельницька область",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "городок хмельницька область",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кам янець подільський",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "кам янець подільський",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кривий ріг ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "кривий ріг ціна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна львів ціни калькулятор",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціни",
+   "local": true,
+   "modifier": "львів ціни калькулятор",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна літній зимовий режим",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "літній зимовий режим",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на балкон ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "на балкон ціна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на зимовий період",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на зимовий період",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на зимовий режим",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "на зимовий режим",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна потіють що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "потіють що робити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна режим літо зима",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "режим літо зима",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна у ванну кімнату",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "у ванну кімнату",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна христинівка черкаська область",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "local",
+   "local": true,
+   "modifier": "христинівка черкаська область",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна в україні",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна в україні",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна ціна з установкою",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "ціна з установкою",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна який профіль вибрати",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "який",
+   "local": false,
+   "modifier": "який профіль вибрати",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна і двері ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "і двері ціна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна івано франківськ ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "івано франківськ ціна",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "плачуть пластикові вікна що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "плачуть що робити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "потіють пластикові вікна що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "потіють що робити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує поставити пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує поставити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки років служать пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "скільки",
+   "local": false,
+   "modifier": "скільки років служать",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "течуть пластикові вікна що робити",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "течуть що робити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна помалювати пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "чи можна помалювати",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна фарбувати пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "чи можна фарбувати",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому пластикові вікна пропускають холод",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому пропускають холод",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому потіють пластикові вікна зовні",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіють зовні",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чому потіють пластикові вікна зсередини",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чому",
+   "local": false,
+   "modifier": "чому потіють зсередини",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка гарантія на пластикові вікна",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "яка",
+   "local": false,
+   "modifier": "яка гарантія на",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка ціна встановити пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка ціна встановити",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка ціна на пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка ціна на",
+   "words": 5,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна кам янець подільський ціна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "кам янець подільський ціна",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна на балкон ціна львів",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": true,
+   "modifier": "на балкон ціна львів",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "пластикові вікна і двері на балкон",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "і двері на балкон",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштують пластикові вікна в житомирі",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": true,
+   "modifier": "скільки коштують в житомирі",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштують пластикові вікна в польщі",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштують в польщі",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштують пластикові вікна в україні",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштують в україні",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштують пластикові вікна на балкон",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштують на балкон",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чи можна ставити пластикові вікна взимку",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "чи",
+   "local": false,
+   "modifier": "чи можна ставити взимку",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як відрегулювати пластикові вікна на зиму",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як відрегулювати на зиму",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як відрегулювати пластикові вікна щоб закривалися",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як відрегулювати щоб закривалися",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як пластикові вікна перевести на зиму",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як перевести на зиму",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як утеплити пластикові вікна на зиму",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як утеплити на зиму",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "яка зараз ціна на пластикові вікна",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "ціна",
+   "local": false,
+   "modifier": "яка зараз ціна на",
+   "words": 6,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "коли з явилися пластикові вікна в україні",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "коли",
+   "local": false,
+   "modifier": "коли з явилися в україні",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "скільки коштує поставити пластикові вікна на балкон",
+   "intent": "transactional",
+   "intent_source": "rules",
+   "marker": "скільки кошту",
+   "local": false,
+   "modifier": "скільки коштує поставити на балкон",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чим заклеїти пластикові вікна щоб не дуло",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чим заклеїти щоб не дуло",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "що зробити щоб пластикові вікна не потіли",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "що",
+   "local": false,
+   "modifier": "що зробити щоб не потіли",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як відрегулювати пластикові вікна щоб не дуло",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як відрегулювати щоб не дуло",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як пластикові вікна перевести в зимовий режим",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як перевести в зимовий режим",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як пластикові вікна перевести на зимній режим",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як перевести на зимній режим",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як пластикові вікна поставити на зимовий режим",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як поставити на зимовий режим",
+   "words": 7,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "чим помити пластикові вікна щоб не було розводів",
+   "intent": "mixed",
+   "intent_source": "",
+   "marker": "",
+   "local": false,
+   "modifier": "чим помити щоб не було розводів",
+   "words": 8,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  },
+  {
+   "keyword": "як вставити пластикові вікна в дерев яну хату",
+   "intent": "informational",
+   "intent_source": "rules",
+   "marker": "як",
+   "local": false,
+   "modifier": "як вставити в дерев яну хату",
+   "words": 8,
+   "sources": [
+    "google"
+   ],
+   "volume": null,
+   "kd": null
+  }
+ ]
+}

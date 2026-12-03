@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "file": "data/reports/20261203-134922-ua.json",
+  "seed": "пластикові вікна",
+  "region": "ua",
+  "region_name": "Україна (укр)",
+  "created": "2026-12-03T13:49:22Z",
+  "count": 296
+ }
+]
