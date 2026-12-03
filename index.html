@@ -27,6 +27,20 @@
   .btn.primary{background:var(--accent2);border-color:var(--accent2);color:#fff}
   .btn.primary:hover{background:var(--accent)}
   .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .search{display:grid;grid-template-columns:minmax(260px,2fr) 190px minmax(180px,1.2fr) auto auto;gap:10px;align-items:center;margin-bottom:12px}
+  .search input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:15px Inter,sans-serif;outline:none}
+  .search input:focus{border-color:var(--accent)}
+  .search .status{grid-column:1/-1;font-size:13.5px;color:var(--muted);min-height:0}
+  .search .status:empty{display:none}
+  .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--muted);border-top-color:var(--accent);border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .modal{position:fixed;inset:0;background:#000a;display:none;place-items:center;z-index:10;padding:20px}
+  .modal.open{display:grid}
+  .modal .box{max-width:560px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .modal h3{margin:0 0 10px}
+  .modal ol{padding-left:20px;color:var(--muted);font-size:14px}
+  .modal input{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:14px "JetBrains Mono",monospace;margin:10px 0}
+  .modal .row{display:flex;gap:8px;justify-content:flex-end}
   .toolbar{display:grid;grid-template-columns:minmax(240px,1.4fr) minmax(200px,1fr) 170px 200px auto;gap:10px;align-items:center}
   select,input[type=search]{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:14px Inter,sans-serif;outline:none}
   select:focus,input:focus{border-color:var(--accent)}
@@ -54,7 +68,7 @@
   .pill.navigational{color:var(--n);border-color:#c084fc55;background:#c084fc14}
   .pill.mixed{color:var(--m);border-color:#94a3b855;background:#94a3b814}
   .ai{font-size:11px;color:var(--muted);margin-left:6px}
-  .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 6px;margin-right:4px}
+  .tag{white-space:nowrap;display:inline-block;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 6px;margin-right:4px}
   .soon{color:#4b5262}
   .empty{padding:48px 20px;text-align:center;color:var(--muted)}
   .empty h2{color:var(--text);margin:0 0 8px;font-size:20px}
@@ -65,7 +79,21 @@
   .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
   footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
   @media (max-width:900px){
-    .toolbar{grid-template-columns:1fr 1fr}
+    .search{display:grid;grid-template-columns:minmax(260px,2fr) 190px minmax(180px,1.2fr) auto auto;gap:10px;align-items:center;margin-bottom:12px}
+  .search input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:15px Inter,sans-serif;outline:none}
+  .search input:focus{border-color:var(--accent)}
+  .search .status{grid-column:1/-1;font-size:13.5px;color:var(--muted);min-height:0}
+  .search .status:empty{display:none}
+  .spin{display:inline-block;width:12px;height:12px;border:2px solid var(--muted);border-top-color:var(--accent);border-radius:50%;animation:sp 0.8s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .modal{position:fixed;inset:0;background:#000a;display:none;place-items:center;z-index:10;padding:20px}
+  .modal.open{display:grid}
+  .modal .box{max-width:560px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .modal h3{margin:0 0 10px}
+  .modal ol{padding-left:20px;color:var(--muted);font-size:14px}
+  .modal input{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:14px "JetBrains Mono",monospace;margin:10px 0}
+  .modal .row{display:flex;gap:8px;justify-content:flex-end}
+  .toolbar{grid-template-columns:1fr 1fr}
     .stats{grid-template-columns:repeat(3,1fr)}
     .how{grid-template-columns:1fr}
   }
@@ -78,8 +106,25 @@
       <div class="logo-mark">◎</div>
       <div>TopicPane<small>Безкоштовний збір семантики: ідеї ключів, інтент, локальні запити</small></div>
     </div>
-    <a class="btn primary" id="newRun" target="_blank" rel="noopener">＋ Новий збір</a>
+    <a class="btn" id="newRun" target="_blank" rel="noopener">GitHub Actions ↗</a>
   </header>
+
+  <form class="panel search" id="searchForm" autocomplete="off">
+    <input type="search" id="seed" placeholder="Введи ключ, напр. пластикові вікна" required aria-label="Ключ">
+    <select id="region" aria-label="Регіон">
+      <option value="ua">🇺🇦 Україна (укр)</option>
+      <option value="ua-ru">🇺🇦 Україна (рос)</option>
+      <option value="pl">🇵🇱 Польща</option>
+      <option value="cz">🇨🇿 Чехія</option>
+      <option value="kz">🇰🇿 Казахстан</option>
+      <option value="ca">🇨🇦 Канада</option>
+      <option value="us">🇺🇸 США</option>
+    </select>
+    <input type="text" id="brands" placeholder="Бренди через кому (необов'язково)" aria-label="Бренди">
+    <button class="btn primary" type="submit" id="go">Шукати</button>
+    <button class="btn" type="button" id="settings" title="GitHub-токен">⚙</button>
+    <div class="status" id="status"></div>
+  </form>
 
   <div class="panel toolbar">
     <select id="report" aria-label="Звіт"></select>
@@ -105,9 +150,22 @@
 
   <div id="main"></div>
 
-  <footer>TopicPane · дані: Google і Bing Autocomplete · частотність (Google Ads API) і KD — у наступних версіях</footer>
+  <footer>TopicPane · ідеї: Google, Bing і DuckDuckGo Autocomplete · частотність: імпорт з Google Keyword Planner · KD — у наступній версії</footer>
 </div>
 <div class="toast" id="toast"></div>
+<input type="file" id="kpFile" accept=".csv,.tsv,.txt" hidden>
+<div class="modal" id="modal"><div class="box">
+  <h3>Підключення GitHub</h3>
+  <p style="color:var(--muted);font-size:14px;margin:0 0 6px">Пошук запускає збір у GitHub Actions твого репозиторію. Для цього потрібен токен. Він зберігається тільки в цьому браузері.</p>
+  <ol>
+    <li>Відкрий <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Fine-grained token</a>.</li>
+    <li>Repository access → <b>Only select repositories</b> → <b>topicpane</b>.</li>
+    <li>Permissions → Repository → <b>Actions: Read and write</b>, <b>Contents: Read-only</b>.</li>
+    <li>Generate token → скопіюй і встав сюди.</li>
+  </ol>
+  <input type="password" id="token" placeholder="github_pat_…">
+  <div class="row"><button class="btn" id="tokDel" type="button">Видалити токен</button><button class="btn" id="tokCancel" type="button">Скасувати</button><button class="btn primary" id="tokSave" type="button">Зберегти</button></div>
+</div></div>
 
 <script>
 const REPO = "shevlyakova-seo/topicpane";
@@ -118,6 +176,7 @@ const INTENTS = {
   navigational:  {label: "Навігаційний",  short: "N"},
   mixed:         {label: "Змішаний",      short: "?"}
 };
+const SRC = {google:"Google", bing:"Bing", duckduckgo:"DDG", planner:"Planner"};
 const $ = id => document.getElementById(id);
 let index = [], report = null, sortKey = "default", sortDir = 1;
 
@@ -137,11 +196,16 @@ async function loadIndex(){
     sel.innerHTML = `<option>Звітів ще немає</option>`; sel.disabled = true;
     renderEmpty(); return;
   }
-  sel.innerHTML = index.map((x,i)=>`<option value="${i}">${esc(x.seed)} · ${esc(x.region_name||x.region)} · ${esc(x.count)} ключів · ${esc(fmtDate(x.created))}</option>`).join("");
+  fillSelect();
   const fromHash = decodeURIComponent(location.hash.slice(1));
   const idx = index.findIndex(x=>x.file===fromHash);
   sel.value = idx >= 0 ? idx : 0;
   await loadReport();
+}
+
+function fillSelect(){
+  const sel = $("report"); sel.disabled = false;
+  sel.innerHTML = index.map((x,i)=>`<option value="${i}">${esc(x.seed)} · ${esc(x.region_name||x.region)} · ${esc(x.count)} ключів · ${esc(fmtDate(x.created))}</option>`).join("");
 }
 
 async function loadReport(){
@@ -151,6 +215,8 @@ async function loadReport(){
   try{
     const r = await fetch(`${item.file}?t=${Date.now()}`);
     report = await r.json();
+    report._file = item.file;
+    try{ const saved = localStorage.getItem("tp-planner:"+item.file); if(saved) mergePlanner(JSON.parse(saved), false); }catch(e){}
   }catch(e){ report = null; $("main").innerHTML = `<div class="panel empty">Не вдалося завантажити звіт.</div>`; return; }
   render();
 }
@@ -194,13 +260,14 @@ function render(){
   const rows = filtered();
   const cols = [
     ["keyword","Ключ"],["intent","Інтент"],["modifier","Модифікатор"],["words","Слів"],
-    ["sources","Джерело"],["volume","Частотність"],["kd","KD"]
+    ["sources","Джерело"],["volume","Частотність"],["ads_comp","Конк. Ads"],["kd","KD"]
   ];
   const arrow = k => sortKey===k ? `<span class="arr">${sortDir>0?"▲":"▼"}</span>` : "";
   $("main").innerHTML = `
     <div class="meta">
       <div>Показано <b style="color:var(--text)">${rows.length}</b> з ${report.count} · зерно «${esc(report.seed)}» · ${esc(report.region_name)} · ${esc(fmtDate(report.created))}</div>
       <div class="actions">
+        <button class="btn" id="kp" title="Експорт з Google Ads → Планувальник ключових слів">⇪ Частотність з Keyword Planner</button>
         <button class="btn" id="copy">⧉ Копіювати для Google Таблиць</button>
         <button class="btn" id="csv">⇩ CSV</button>
       </div>
@@ -212,14 +279,16 @@ function render(){
         <td><span class="pill ${r.intent}" title="${esc(r.marker?("маркер: "+r.marker):"")}">${INTENTS[r.intent]?.label||r.intent}</span>${r.intent_source==="ai"?'<span class="ai">AI</span>':""}${r.local?' <span class="tag">📍 локальний</span>':""}</td>
         <td class="mono">${esc(r.modifier)}</td>
         <td class="mono">${r.words}</td>
-        <td>${r.sources.map(s=>`<span class="tag">${s==="google"?"Google":"Bing"}</span>`).join("")}</td>
-        <td class="${r.volume==null?"soon":"mono"}">${r.volume==null?"—":r.volume}</td>
+        <td>${r.sources.map(s=>`<span class="tag">${SRC[s]||s}</span>`).join("")}</td>
+        <td class="${r.volume==null?"soon":"mono"}" title="${esc(r.volume_text||"")}">${r.volume==null?"—":esc(r.volume_text||fmtNum(r.volume))}</td>
+        <td class="${r.ads_comp==null?"soon":"mono"}">${r.ads_comp==null?"—":r.ads_comp}</td>
         <td class="${r.kd==null?"soon":"mono"}">${r.kd==null?"—":r.kd}</td>
       </tr>`).join("")}</tbody>
     </table></div>`;
   $("main").querySelectorAll("th").forEach(th=>th.onclick=()=>{
     const k=th.dataset.k; if(sortKey===k) sortDir*=-1; else {sortKey=k; sortDir=1} render();
   });
+  $("kp").onclick = ()=>$("kpFile").click();
   $("copy").onclick = ()=>{
     const tsv = toRows(rows).map(r=>r.join("\t")).join("\n");
     navigator.clipboard.writeText(tsv).then(()=>toast("Скопійовано — встав у Google Таблиці (Ctrl+V)"),()=>toast("Не вдалося скопіювати"));
@@ -235,22 +304,158 @@ function render(){
 }
 
 function toRows(rows){
-  return [["Ключ","Інтент","Локальний","Модифікатор","Слів","Джерело","Частотність","KD"]]
+  return [["Ключ","Інтент","Локальний","Модифікатор","Слів","Джерело","Частотність","Конк. Ads","KD"]]
     .concat(rows.map(r=>[r.keyword, INTENTS[r.intent]?.label||r.intent, r.local?"так":"", r.modifier, r.words,
-      r.sources.join(", "), r.volume ?? "", r.kd ?? ""]));
+      r.sources.join(", "), r.volume_text || (r.volume ?? ""), r.ads_comp ?? "", r.kd ?? ""]));
 }
 
 function renderEmpty(){
   $("stats").innerHTML = "";
   $("main").innerHTML = `<div class="panel empty">
     <h2>Звітів ще немає</h2>
-    <p>Запусти перший збір — це займає 1–3 хвилини.</p>
+    <p>Введи ключ угорі й натисни «Шукати» — збір займає 1–3 хвилини.</p>
     <div class="how">
-      <div><b>1 · Новий збір</b>Натисни «＋ Новий збір» (відкриється GitHub Actions) → «Run workflow».</div>
-      <div><b>2 · Параметри</b>Введи зерно, обери регіон (ua, pl, cz, kz, ca…) і за потреби бренди.</div>
-      <div><b>3 · Результат</b>Коли запуск стане зеленим ✓, онови цю сторінку — звіт з'явиться у списку.</div>
+      <div><b>1 · Ключ</b>Введи зерно, напр. «пластикові вікна», і обери регіон.</div>
+      <div><b>2 · Шукати</b>Першого разу сайт попросить GitHub-токен (⚙) — він лишається тільки в цьому браузері.</div>
+      <div><b>3 · Результат</b>Таблиця з'явиться сама. Частотність додай кнопкою «Частотність з Keyword Planner».</div>
     </div></div>`;
 }
+
+// ---------- Пошук з сайту: запуск GitHub Actions ----------
+const API = "https://api.github.com/repos/" + REPO;
+function getToken(){try{return localStorage.getItem("tp-token")||""}catch(e){return ""}}
+function setToken(t){try{t?localStorage.setItem("tp-token",t):localStorage.removeItem("tp-token")}catch(e){}}
+function openModal(){ $("token").value = getToken(); $("modal").classList.add("open"); $("token").focus(); }
+function closeModal(){ $("modal").classList.remove("open"); }
+$("settings").onclick = openModal;
+$("tokCancel").onclick = closeModal;
+$("tokSave").onclick = ()=>{ setToken($("token").value.trim()); closeModal(); toast("Токен збережено"); };
+$("tokDel").onclick = ()=>{ setToken(""); $("token").value=""; toast("Токен видалено"); };
+$("modal").onclick = e=>{ if(e.target.id==="modal") closeModal(); };
+
+async function gh(path, opts={}){
+  const r = await fetch(API + path, {...opts, headers:{
+    "Authorization":"Bearer " + getToken(), "Accept": opts.accept || "application/vnd.github+json",
+    "X-GitHub-Api-Version":"2022-11-28", ...(opts.body?{"Content-Type":"application/json"}:{})
+  }});
+  if(r.status===401 || r.status===403) throw new Error("GitHub відхилив токен — перевір права (Actions: Read and write)");
+  if(!r.ok && r.status!==204) throw new Error("GitHub API: " + r.status);
+  return r;
+}
+function setStatus(html){ $("status").innerHTML = html; }
+const sleep = ms => new Promise(r=>setTimeout(r,ms));
+let busy = false;
+
+$("searchForm").addEventListener("submit", async e=>{
+  e.preventDefault();
+  if(busy) return;
+  const seed = $("seed").value.trim(); if(!seed) return;
+  if(!getToken()){ openModal(); return; }
+  busy = true; $("go").disabled = true;
+  const started = Date.now() - 5000;
+  try{
+    setStatus('<span class="spin"></span>Запускаю збір…');
+    await gh("/actions/workflows/collect.yml/dispatches", {method:"POST", body: JSON.stringify({
+      ref:"main", inputs:{seed, region:$("region").value, brands:$("brands").value.trim()}
+    })});
+    let run = null;
+    for(let i=0;i<120;i++){                       // до ~10 хв
+      await sleep(i<3?3000:5000);
+      const r = await (await gh("/actions/workflows/collect.yml/runs?event=workflow_dispatch&per_page=5")).json();
+      run = (r.workflow_runs||[]).find(x=>new Date(x.created_at).getTime() >= started) || run;
+      if(!run){ setStatus('<span class="spin"></span>Чекаю на запуск у GitHub…'); continue; }
+      const sec = Math.round((Date.now()-new Date(run.created_at).getTime())/1000);
+      if(run.status !== "completed"){
+        setStatus(`<span class="spin"></span>${run.status==="queued"?"У черзі":"Збираю підказки Google, Bing, DuckDuckGo"}… ${sec} с · <a href="${run.html_url}" target="_blank" rel="noopener">лог</a>`);
+        continue;
+      }
+      if(run.conclusion !== "success") throw new Error(`Збір завершився з помилкою — <a href="${run.html_url}" target="_blank" rel="noopener">відкрий лог</a>`);
+      break;
+    }
+    if(!run || run.status!=="completed") throw new Error("Збір триває задовго — онови сторінку пізніше");
+    setStatus('<span class="spin"></span>Завантажую результат…');
+    // Беремо дані одразу з репозиторію через API (не чекаємо оновлення GitHub Pages)
+    const idx = await (await gh("/contents/data/index.json?ref=main", {accept:"application/vnd.github.raw+json"})).json();
+    const item = idx[0];
+    const rep = await (await gh("/contents/" + item.file + "?ref=main", {accept:"application/vnd.github.raw+json"})).json();
+    index = idx; fillSelect(); $("report").value = 0;
+    report = rep; report._file = item.file; sortKey="default";
+    history.replaceState(null,"","#"+encodeURIComponent(item.file));
+    render();
+    setStatus(`✓ Готово: ${rep.count} ключів для «${esc(rep.seed)}»`);
+  }catch(err){
+    setStatus("✗ " + err.message);
+  }finally{
+    busy = false; $("go").disabled = false;
+  }
+});
+
+// ---------- Keyword Planner CSV ----------
+function fmtNum(n){return Number(n).toLocaleString("uk-UA")}
+function normKw(s){return String(s||"").toLowerCase().replace(/ё/g,"е").replace(/[’`]/g,"'").replace(/\s+/g," ").trim()}
+function parseNum(txt){
+  // "1 000", "1K – 10K", "1 тис. – 10 тис.", "100 – 1 тис." → нижня межа
+  const t = String(txt||"").toLowerCase().replace(/\u00a0/g," ").trim();
+  if(!t || t==="--" || t==="-") return null;
+  const first = t.split(/[–—-]/)[0];
+  const m = first.match(/[\d\s.,]+/); if(!m) return null;
+  let n = parseFloat(m[0].replace(/\s/g,"").replace(",","."));
+  if(/k|тис|tys|tis/.test(first)) n*=1000;
+  if(/m|млн|mln|mil/.test(first) && !/k/.test(first)) n*=1e6;
+  return isNaN(n)?null:Math.round(n);
+}
+function splitLine(line, d){
+  if(d==="\t") return line.split("\t").map(x=>x.replace(/^"|"$/g,"").trim());
+  const out=[]; let cur="", q=false;
+  for(const ch of line){ if(ch==='"'){q=!q;continue} if(ch===d && !q){out.push(cur.trim());cur="";continue} cur+=ch }
+  out.push(cur.trim()); return out;
+}
+function parsePlanner(text){
+  const lines = text.split(/\r?\n/).filter(l=>l.trim());
+  const isKw = c => /^(keyword|ключове слово|ключові слова|ключевое слово|ключевые слова|słowo kluczowe|klíčové slovo)$/i.test(c.replace(/^"|"$/g,"").trim());
+  let h = lines.findIndex(l=>l.split(/\t|,|;/).some(c=>isKw(c.trim())));
+  if(h<0) throw new Error("Не знайшла колонку «Keyword / Ключове слово»");
+  const d = lines[h].includes("\t") ? "\t" : (lines[h].includes(";") ? ";" : ",");
+  const head = splitLine(lines[h], d).map(x=>x.toLowerCase());
+  const ci = head.findIndex(isKw);
+  const vi = head.findIndex(x=>/avg\.? monthly searches|середн|средн|średnia|průměrn/.test(x));
+  const xi = head.findIndex(x=>/competition \(index|індекс|индекс|indeks|index konkur/.test(x));
+  if(vi<0) throw new Error("Не знайшла колонку середньої кількості запитів");
+  const out = {};
+  for(const line of lines.slice(h+1)){
+    const c = splitLine(line, d); const kw = normKw(c[ci]); if(!kw) continue;
+    out[kw] = {text:(c[vi]||"").trim(), n:parseNum(c[vi]), comp: xi>=0 && c[xi]!=="" ? parseNum(c[xi]) : null};
+  }
+  return out;
+}
+function mergePlanner(data, announce=true){
+  const byKw = new Map(report.keywords.map(r=>[normKw(r.keyword), r]));
+  let matched=0, added=0;
+  for(const [kw,v] of Object.entries(data)){
+    let r = byKw.get(kw);
+    if(!r){
+      r = {keyword:kw, intent:"mixed", intent_source:"", marker:"", local:false, modifier:"", words:kw.split(" ").length,
+           sources:["planner"], volume:null, kd:null};
+      report.keywords.push(r); byKw.set(kw,r); added++;
+    } else matched++;
+    r.volume = v.n; r.volume_text = /[–—]|k|тис/i.test(v.text) ? v.text : null; r.ads_comp = v.comp;
+    if(!r.sources.includes("planner")) r.sources.push("planner");
+  }
+  report.count = report.keywords.length;
+  if(announce) toast(`Частотність: ${matched} збігів, ${added} нових ключів з Planner`);
+}
+$("kpFile").addEventListener("change", async e=>{
+  const f = e.target.files[0]; if(!f || !report) return;
+  const buf = new Uint8Array(await f.arrayBuffer());
+  const enc = (buf[0]===0xFF && buf[1]===0xFE) ? "utf-16le" : (buf[0]===0xFE && buf[1]===0xFF) ? "utf-16be" : "utf-8";
+  try{
+    const data = parsePlanner(new TextDecoder(enc).decode(buf));
+    mergePlanner(data);
+    try{ localStorage.setItem("tp-planner:"+report._file, JSON.stringify(data)); }catch(err){}
+    sortKey="volume"; sortDir=-1; render();
+  }catch(err){ toast(err.message); }
+  e.target.value="";
+});
 
 ["q","intent","words","local"].forEach(id=>$(id).addEventListener("input",render));
 $("report").addEventListener("change",()=>{sortKey="default";loadReport()});
