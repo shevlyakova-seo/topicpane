@@ -39,13 +39,13 @@ RU_ALPHABET = "абвгдежзийклмнопрстуфхцчшщэюя"
 EN_ALPHABET = "abcdefghijklmnopqrstuvwxyz"
 
 REGIONS = {
-    "ua":    {"name": "Україна (укр)",   "hl": "uk", "gl": "UA", "mkt": "uk-UA", "lang": "uk", "alphabet": UK_ALPHABET},
-    "ua-ru": {"name": "Україна (рос)",   "hl": "ru", "gl": "UA", "mkt": "ru-UA", "lang": "ru", "alphabet": RU_ALPHABET},
-    "pl":    {"name": "Польща",          "hl": "pl", "gl": "PL", "mkt": "pl-PL", "lang": "pl", "alphabet": "abcdefghijklłmnoprstuwyzśżź"},
-    "cz":    {"name": "Чехія",           "hl": "cs", "gl": "CZ", "mkt": "cs-CZ", "lang": "cs", "alphabet": "abcčdefghijklmnoprřsštuvzž"},
-    "kz":    {"name": "Казахстан (рос)", "hl": "ru", "gl": "KZ", "mkt": "ru-KZ", "lang": "ru", "alphabet": RU_ALPHABET},
-    "ca":    {"name": "Канада (англ)",   "hl": "en", "gl": "CA", "mkt": "en-CA", "lang": "en", "alphabet": EN_ALPHABET},
-    "us":    {"name": "США",             "hl": "en", "gl": "US", "mkt": "en-US", "lang": "en", "alphabet": EN_ALPHABET},
+    "ua":    {"name": "Україна (укр)",   "hl": "uk", "gl": "UA", "mkt": "uk-UA", "ddg": "ua-uk", "lang": "uk", "alphabet": UK_ALPHABET},
+    "ua-ru": {"name": "Україна (рос)",   "hl": "ru", "gl": "UA", "mkt": "ru-UA", "ddg": "ua-uk", "lang": "ru", "alphabet": RU_ALPHABET},
+    "pl":    {"name": "Польща",          "hl": "pl", "gl": "PL", "mkt": "pl-PL", "ddg": "pl-pl", "lang": "pl", "alphabet": "abcdefghijklłmnoprstuwyzśżź"},
+    "cz":    {"name": "Чехія",           "hl": "cs", "gl": "CZ", "mkt": "cs-CZ", "ddg": "cz-cs", "lang": "cs", "alphabet": "abcčdefghijklmnoprřsštuvzž"},
+    "kz":    {"name": "Казахстан (рос)", "hl": "ru", "gl": "KZ", "mkt": "ru-KZ", "ddg": "kz-ru", "lang": "ru", "alphabet": RU_ALPHABET},
+    "ca":    {"name": "Канада (англ)",   "hl": "en", "gl": "CA", "mkt": "en-CA", "ddg": "ca-en", "lang": "en", "alphabet": EN_ALPHABET},
+    "us":    {"name": "США",             "hl": "en", "gl": "US", "mkt": "en-US", "ddg": "us-en", "lang": "en", "alphabet": EN_ALPHABET},
 }
 
 QUESTION_WORDS = {
@@ -54,6 +54,28 @@ QUESTION_WORDS = {
     "pl": ["jak", "co", "gdzie", "ile", "dlaczego", "jaki", "jaka", "kiedy", "czy"],
     "cs": ["jak", "co", "kde", "kolik", "proč", "jaký", "jaká", "kdy"],
     "en": ["how", "what", "where", "how much", "why", "which", "when", "best", "is"],
+}
+
+# Комерційні модифікатори: "зерно + купити", "купити + зерно" тощо
+COMMERCIAL_MODIFIERS = {
+    "uk": ["купити", "ціна", "ціни", "вартість", "недорого", "замовити", "доставка", "відгуки", "кращі",
+           "рейтинг", "де купити", "оптом", "бу", "знижки", "з установкою", "під ключ"],
+    "ru": ["купить", "цена", "цены", "стоимость", "недорого", "заказать", "доставка", "отзывы", "лучшие",
+           "рейтинг", "где купить", "оптом", "бу", "скидки", "с установкой", "под ключ"],
+    "pl": ["kup", "kupić", "cena", "ceny", "cennik", "tanio", "sklep", "opinie", "najlepsze", "ranking",
+           "gdzie kupić", "hurt", "promocja", "z montażem", "producent"],
+    "cs": ["koupit", "cena", "ceny", "ceník", "levně", "e-shop", "recenze", "nejlepší", "srovnání",
+           "kde koupit", "velkoobchod", "akce", "s montáží", "výrobce"],
+    "en": ["buy", "price", "prices", "cost", "cheap", "for sale", "near me", "reviews", "best", "company",
+           "installation", "replacement", "where to buy", "wholesale", "deals"],
+}
+# Модифікатори, які ставимо перед зерном
+PREFIX_MODIFIERS = {
+    "uk": ["купити", "замовити", "ціна на", "кращі"],
+    "ru": ["купить", "заказать", "цена на", "лучшие"],
+    "pl": ["kup", "najlepsze", "tanie"],
+    "cs": ["koupit", "nejlepší", "levné"],
+    "en": ["buy", "best", "cheap"],
 }
 
 # ---------------------------------------------------------------------------
@@ -71,10 +93,10 @@ MARKERS = {
     },
     "transactional": {
         "uk": ["купи", "придба", "замов", "ціна", "ціни", "ціною", "вартіст", "скільки кошту", "прайс", "доставк",
-               "недорог", "дешев", "знижк", "акці", "розпродаж", "оптом", "кредит", "розстрочк", "магазин",
+               "недорог", "дешев", "бу", "б/у", "вживан", "знижк", "акці", "розпродаж", "оптом", "кредит", "розстрочк", "магазин",
                "оренд", "прокат", "під ключ", "встановлен", "монтаж", "ремонт", "записатис", "запис до", "послуг"],
         "ru": ["купи", "приобре", "заказ", "цена", "цены", "ценой", "стоимост", "сколько стоит", "прайс", "доставк",
-               "недорог", "дешев", "скидк", "акци", "распродаж", "оптом", "кредит", "рассрочк", "магазин",
+               "недорог", "дешев", "бу", "б/у", "скидк", "акци", "распродаж", "оптом", "кредит", "рассрочк", "магазин",
                "аренд", "прокат", "под ключ", "установк", "монтаж", "ремонт", "записат", "запись к", "услуг"],
         "pl": ["kup", "kupi", "zamów", "zamowi", "cena", "ceny", "cennik", "koszt", "ile kosztuje", "tanio", "tani",
                "promocj", "rabat", "wyprzedaż", "hurt", "raty", "sklep", "wynajem", "wypożyczal", "montaż", "naprawa",
@@ -121,16 +143,48 @@ MARKERS = {
     },
 }
 
+UA_CITIES = [
+    "київ", "києві", "вінниц", "луцьк", "дніпр", "донецьк", "житомир", "ужгород", "запоріж", "івано-франківськ",
+    "кропивницьк", "луганськ", "львів", "миколаїв", "одес", "полтав", "рівн", "суми", "сумах", "тернопіл",
+    "харків", "херсон", "хмельницьк", "черкас", "чернівц", "чернігів", "чернігові", "кривий", "ріг", "кривому",
+    "розі", "маріупол", "кременчу", "біла", "церкв", "білій", "церкві", "бровар", "бориспіл", "ірпін",
+    "ірпені", "буча", "бучі", "вишгород", "гостомел", "обухів", "фастів", "васильків", "боярк", "вишнев",
+    "славутич", "бердичів", "коростен", "новоград", "звягел", "мукачев", "берегов", "хуст", "виноградів", "свалява",
+    "рахів", "тячів", "перечин", "іршав", "чоп", "кам'янець-подільськ", "шепетівк", "нетішин", "старокостянтинів", "коломи",
+    "калуш", "надвірн", "долин", "бурштин", "яремч", "болехів", "трускавц", "дрогобич", "стрий", "червоноград",
+    "шептицьк", "самбір", "борислав", "жовкв", "яворів", "золочів", "новояворівськ", "ковел", "володимир", "нововолинськ",
+    "ковель", "здолбунів", "дубн", "вараш", "сарн", "костопіл", "кременец", "чортків", "бережан", "збараж",
+    "хотин", "сторожинець", "новодністровськ", "могилів-подільськ", "жмеринк", "хмільник", "гайсин", "ладижин", "козятин", "тульчин",
+    "бар", "уман", "сміл", "золотонош", "канів", "ватутін", "олександрі", "світловодськ", "знам'янк", "кам'янськ",
+    "нікопол", "павлоград", "новомосковськ", "самар", "жовті", "води", "марганец", "покров", "первомайськ", "вознесенськ",
+    "южноукраїнськ", "очаків", "ізмаїл", "білгород-дністровськ", "чорноморськ", "південне", "подільськ", "балт", "роздільн", "бердянськ",
+    "мелітопол", "енергодар", "токмак", "ковар", "новоолександрівськ", "мирноград", "краматорськ", "слов'янськ", "покровськ", "бахмут",
+    "дружківк", "костянтинівк", "ізюм", "куп'янськ", "лозов", "чугуїв", "балаклі", "мерефа", "люботин", "нова",
+    "каховка", "каховка", "скадовськ", "генічеськ", "нікопол", "лубни", "миргород", "гадяч", "пирятин", "горішні",
+    "плавні", "карлівк", "конотоп", "шостк", "ромн", "охтирк", "лебедин", "тростянець", "ніжин", "прилук",
+    "бахмач", "новгород-сіверськ", "корюківк", "городок",
+]
+
 LOCAL_MARKERS = {
     "uk": ["біля мене", "поруч", "поблизу", "на карті", "київ", "києві", "львів", "харків", "одес", "дніпр",
            "запоріжж", "вінниц", "ужгород", "мукачев", "івано-франківськ", "тернопіл", "луцьк", "рівн", "полтав",
-           "черкас", "житомир", "чернівц", "хмельницьк", "кривий ріг", "кривому розі", "суми", "миколаїв"],
+           ] + UA_CITIES,
     "ru": ["рядом", "возле меня", "поблизости", "на карте", "киев", "львов", "харьков", "одесс", "днепр",
-           "запорож", "алматы", "астан", "шымкент", "караганд", "актоб", "павлодар", "усть-каменогорск"],
+           "запорож", "винниц", "житомир", "николаев", "полтав", "чернигов", "черкасс", "кривой рог", "ужгород",
+           "ровн", "луцк", "тернопол", "ивано-франковск", "хмельницк", "черновц", "херсон", "сум", "мариупол",
+           "алматы", "алма-ат", "астан", "нур-султан", "шымкент", "караганд", "актоб", "актау", "атырау",
+           "павлодар", "усть-каменогорск", "семе", "костана", "кызылорд", "уральск", "петропавловск", "тараз",
+           "туркестан", "талдыкорган", "кокшетау", "экибастуз", "темиртау", "жезказган"],
     "pl": ["w pobliżu", "blisko mnie", "na mapie", "warszaw", "krak", "wrocław", "poznań", "gdańsk", "łódź", "lodz",
-           "szczecin", "lublin", "katowic", "białyst", "bydgoszcz", "gdyni"],
+           "szczecin", "lublin", "katowic", "białyst", "bydgoszcz", "gdyni", "gdynia", "częstochow", "radom",
+           "toruń", "toruni", "sosnowc", "kielc", "rzesz", "gliwic", "zabrz", "olsztyn", "bielsk", "bytom",
+           "zielon", "rybnik", "ruda śląsk", "opol", "tychy", "gorzów", "elbląg", "płock", "wałbrzych",
+           "włocław", "tarn", "chorzów", "koszalin", "kalisz", "legnic", "grudziądz", "słupsk", "jaworzn"],
     "cs": ["v okolí", "poblíž", "na mapě", "praha", "praze", "brno", "brně", "ostrav", "plzeň", "plzni", "liberec",
-           "olomouc", "pardubic", "hradec králové", "české budějovice"],
+           "olomouc", "pardubic", "hradec králové", "hradci králové", "české budějovice", "českých budějovicích",
+           "ústí nad labem", "ústí", "zlín", "kladn", "most", "opav", "frýdek", "karvin", "jihlav", "teplic",
+           "děčín", "chomutov", "karlovy vary", "karlových varech", "jablonec", "mladá boleslav", "prostějov",
+           "přerov", "třebíč", "znojm", "kolín", "tábor", "příbram", "cheb", "písek", "trutnov", "kroměříž"],
     "en": ["near me", "nearby", "near", "toronto", "vaughan", "mississauga", "brampton", "ottawa", "hamilton",
            "markham", "richmond hill", "oakville", "vancouver", "montreal", "calgary", "edmonton", "ontario", "gta"],
 }
@@ -243,20 +297,39 @@ def bing_suggest(query: str, region: dict) -> list:
     return data[1] if isinstance(data, list) and len(data) > 1 else []
 
 
+def ddg_suggest(query: str, region: dict) -> list:
+    params = urllib.parse.urlencode({"q": query, "kl": region.get("ddg", "wt-wt")})
+    data = http_get_json(f"https://duckduckgo.com/ac/?{params}")
+    return [x.get("phrase", "") for x in data if isinstance(x, dict)] if isinstance(data, list) else []
+
+
 def build_queries(seed: str, region: dict) -> list:
     queries = [seed]
     queries += [f"{seed} {ch}" for ch in region["alphabet"]]
-    queries += [f"{q} {seed}" for q in QUESTION_WORDS.get(region["lang"], [])]
-    return queries
+    lang = region["lang"]
+    queries += [f"{q} {seed}" for q in QUESTION_WORDS.get(lang, [])]
+    queries += [f"{seed} {m}" for m in COMMERCIAL_MODIFIERS.get(lang, [])]
+    queries += [f"{m} {seed}" for m in PREFIX_MODIFIERS.get(lang, [])]
+    seen, unique = set(), []
+    for q in queries:
+        if q not in seen:
+            seen.add(q)
+            unique.append(q)
+    return unique
 
 
 def collect(seed: str, region: dict, use_bing: bool = True) -> dict:
     found = {}  # keyword -> set(sources)
     queries = build_queries(seed, region)
-    engines = [("google", google_suggest)] + ([("bing", bing_suggest)] if use_bing else [])
+    engines = [("google", google_suggest), ("duckduckgo", ddg_suggest)]
+    if use_bing:
+        engines.append(("bing", bing_suggest))
     errors = {name: 0 for name, _ in engines}
+    disabled = set()
     for i, q in enumerate(queries, 1):
         for name, fn in engines:
+            if name in disabled:
+                continue
             try:
                 for s in fn(q, region):
                     key = normalize(s)
@@ -266,6 +339,9 @@ def collect(seed: str, region: dict, use_bing: bool = True) -> dict:
                 errors[name] += 1
                 if errors[name] <= 3:
                     print(f"  ! {name}: '{q}': {exc}", file=sys.stderr)
+                if errors[name] >= 5 and name != "google":
+                    disabled.add(name)
+                    print(f"  ! {name} вимкнено після {errors[name]} помилок", file=sys.stderr)
             time.sleep(PAUSE)
         if i % 10 == 0:
             print(f"  … {i}/{len(queries)} запитів, знайдено {len(found)}")
