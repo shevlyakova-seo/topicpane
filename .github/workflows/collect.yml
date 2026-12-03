@@ -1,0 +1,68 @@
+name: Збір ключів
+
+on:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Зерно (ключове слово), напр. пластикові вікна"
+        required: true
+        type: string
+      region:
+        description: "Регіон і мова"
+        required: true
+        default: "ua"
+        type: choice
+        options:
+          - ua
+          - ua-ru
+          - pl
+          - cz
+          - kz
+          - ca
+          - us
+      brands:
+        description: "Бренди через кому для навігаційного інтенту (необов'язково)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: topicpane-collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Отримати код
+        uses: actions/checkout@v4
+
+      - name: Встановити Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Зібрати ключі
+        env:
+          SEED: ${{ inputs.seed }}
+          REGION: ${{ inputs.region }}
+          BRANDS: ${{ inputs.brands }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python scripts/collect.py --seed "$SEED" --region "$REGION" --brands "$BRANDS"
+
+      - name: Зберегти результат у репозиторій
+        env:
+          SEED: ${{ inputs.seed }}
+          REGION: ${{ inputs.region }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Збір ключів: $SEED ($REGION)" || exit 0
+          git pull --rebase
+          git push
